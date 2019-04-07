@@ -46,4 +46,4 @@ You should get 2 lines of chat in your game saying Running BL2 Reborn 1.6.3.4  e
 
 * If you are seeing Say: Exec BL2Reborn.txt in the chat, you did not properly hex edit your game, are using an older version of the tool, or have not followed the instructions properly. Repeat step 1.
 
-*If you when you type exec Bl2reborn.txt and no errors or issues above are displayed, your Hex didnt stick for whatever reasons, just redo it with Hex Multitool and click yes when it ask for backup.
+* If you when you type exec Bl2reborn.txt and no errors or issues above are displayed, your Hex didnt stick for whatever reasons, just redo it with Hex Multitool and click yes when it ask for backup.
