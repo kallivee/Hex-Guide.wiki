@@ -25,7 +25,7 @@ STEP 2
 STEP 3
 -------
 Open BLCMM. DO NOT TRY TO HEX EDIT WITH BLCMM. DO NOT TRY TO SETUP GAME FILES FOR MODS. Open bl2reborn.txt that is in your binaries. Do so by by clicking on File in the top left and then open. You can make any changes you want to make to the mod, such as picking optionals, enabling BAR, etc. MAKE SURE YOU SAVE WHEN YOU ARE DONE IF YOU ARE MAKING CHANGES. 
-Download for BLCMM If you do not have it already [you can download it here.]( https://github.com/BLCM/BLCMods/wiki/Borderlands-Community-Mod-Manager).
+If you do not have it already [you can download it here.]( https://github.com/BLCM/BLCMods/wiki/Borderlands-Community-Mod-Manager).
 
 STEP 4
 -------
