@@ -11,8 +11,7 @@ The first thing you need to do is download the hex multitool. WE HAVE LINKED THE
 
 Unzip the ENTIRE zip folder anywhere, and run hex multitool. **IF YOU DO NOT HAVE VERSION 1.25 - STOP HERE**. YOU DIDNT DOWNLOAD THE HEX MULTITOOL IN THE URL ABOVE. GO BACK AND TRY AGAIN. You CANNOT use it unless its 1.25. No exceptions. Stop here if its not that and download the proper tool. 
 
-You then need to set the filepath to your borderlands2.exe (.\steam\steamapps\common\borderlands2\binaries\win32).
-Once that's done, set your console key to F9. Don't change it to anything else unless you know what you are doing. Make it F9. Lastly, disable sanity check. ONLY when you've done all of these steps do you click apply.  Reference the picture linked below. 
+You then need to set the filepath to your borderlands2.exe (.\steam\steamapps\common\borderlands2\binaries\win32). If prompted, apply the console patch. Once that's done, set your console key to F9. Don't change it to anything else unless you know what you are doing. Make it F9. Lastly, disable sanity check. ONLY when you've done all of these steps do you click apply.  Reference the picture linked below. 
 
 ![](https://i.imgur.com/iuKj09V.png)
 
