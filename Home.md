@@ -13,7 +13,7 @@ Unzip the ENTIRE zip folder anywhere, and run hex multitool. **IF YOU DO NOT HAV
 
 You then need to set the filepath to your borderlands2.exe (.\steam\steamapps\common\borderlands2\binaries\win32). If prompted, apply the console patch. Once that's done, set your console key to F9. Don't change it to anything else unless you know what you are doing. Make it F9. Lastly, disable sanity check. ONLY when you've done all of these steps do you click apply.  Reference the picture linked below. 
 
-![](https://i.imgur.com/iuKj09V.png)
+![](https://i.imgur.com/r2HN3NW.png)
 
 STEP 2
 -------
