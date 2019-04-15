@@ -28,7 +28,7 @@ If you do not have it already [you can download it here.]( https://github.com/BL
 
 STEP 4
 -------
-Launch Borderlands 2. When you are at the character select screen, wait 5-10 seconds then press F9. This WILL bring up your console. Then type
+Launch Borderlands 2. When you are at the character select screen (BE SURE TO BE CONNECTED TO SHIFT FIRST), wait 5-10 seconds then press F9. This WILL bring up your console. Then type
 
  `exec bl2reborn.txt`
 
