@@ -32,7 +32,7 @@ Launch Borderlands 2. When you are at the character select screen (BE SURE TO BE
 
  `exec bl2reborn.txt`
 
-You should get 2 lines of chat in your game saying Running BL2 Reborn 1.6.3.4  etc. 
+You should get 2 lines of chat in your game saying Running BL2 Reborn 1.4  etc. 
 
 ![](https://i.imgur.com/JiYaXRD.jpg)
 -------------------------------------------------------------------
