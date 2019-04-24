@@ -46,3 +46,5 @@ You should get 2 lines of chat in your game saying Running BL2 Reborn 1.4  etc.
 * If you are seeing Say: Exec BL2Reborn.txt in the chat, you did not properly hex edit your game, are using an older version of the tool, or have not followed the instructions properly. Repeat step 1.
 
 * If you when you type exec Bl2reborn.txt and no errors or issues above are displayed, your Hex didnt stick for whatever reasons, just redo it with Hex Multitool and click yes when it ask for backup.
+
+* If all your guns have a black appearance (all the materials of your guns, shields, grenades, relics, etc) there's a potential issue in one of your .ini files. You need to go in your documents folder and ultimately remove your ini files related to Borderlands 2. You can locate where they would be here: `Documents\My games\Borderlands 2\WillowGame\Config` Once that is done, you'll need to launch your game to generate new .ini text files and then re-hex your game from step 1. 
